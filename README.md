@@ -91,4 +91,7 @@ Test coverage includes:
 
 ---
 
+## AI Tool Disclosure
 
+AI-assisted development tools (Antigravity) were used during development for scaffolding boilerplate, structuring Clean Architecture layers, and generating initial test cases, with all architecture decisions, state-machine guards, and reliability checks reviewed and verified via `flutter analyze` and `flutter test`.
+# ride-hailing-app
